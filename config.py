@@ -1,0 +1,70 @@
+# TankBox Game Configuration
+# Author: Voltsparx
+# Contact: voltsparx@gmail.com
+
+# Game Information
+GAME_NAME = "TankBox"
+AUTHOR = "Voltsparx"
+CONTACT = "voltsparx@gmail.com"
+VERSION = "1.0.0"
+
+# Screen Settings
+SCREEN_WIDTH = 1600
+SCREEN_HEIGHT = 900
+FPS = 60
+TILE_SIZE = 40
+
+# Map Settings
+MAP_WIDTH = 40  # tiles
+MAP_HEIGHT = 22  # tiles
+
+# Tank Settings
+TANK_SIZE = 32
+TANK_HEALTH = 5
+TANK_SPEED = 3
+TANK_ROTATION_SPEED = 5
+TANK_FIRE_COOLDOWN = 10
+
+# Bullet Settings
+BULLET_SPEED = 7
+BULLET_SIZE = 8
+BULLET_LIFETIME = 300  # frames
+
+# Game Modes
+GAME_MODE_SINGLE_PLAYER = "single_player"
+GAME_MODE_BLUETOOTH = "bluetooth"
+GAME_MODE_WIFI_LAN = "wifi_lan"
+
+# Multiplayer Settings
+MIN_PLAYERS = 2
+MAX_PLAYERS = 6
+
+# Single Player Settings
+DIFFICULTY_EASY = "easy"
+DIFFICULTY_MEDIUM = "medium"
+DIFFICULTY_HARD = "hard"
+DIFFICULTIES = [DIFFICULTY_EASY, DIFFICULTY_MEDIUM, DIFFICULTY_HARD]
+
+# Network Settings
+SERVER_HOST = "0.0.0.0"
+SERVER_PORT = 9999
+BLUETOOTH_PORT = 3
+NETWORK_UPDATE_RATE = 60  # Hz
+
+# Colors
+COLOR_WHITE = (255, 255, 255)
+COLOR_BLACK = (0, 0, 0)
+COLOR_RED = (255, 0, 0)
+COLOR_BLUE = (0, 0, 255)
+COLOR_GREEN = (0, 255, 0)
+COLOR_YELLOW = (255, 255, 0)
+COLOR_CYAN = (0, 255, 255)
+COLOR_MAGENTA = (255, 0, 255)
+COLOR_GRAY = (128, 128, 128)
+COLOR_DARK_GRAY = (64, 64, 64)
+
+PLAYER_COLORS = [COLOR_RED, COLOR_BLUE, COLOR_GREEN, COLOR_YELLOW, COLOR_CYAN, COLOR_MAGENTA]
+
+# Sound Settings
+ENABLE_SOUND = True
+VOLUME = 0.7

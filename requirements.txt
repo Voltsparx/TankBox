@@ -1,0 +1,5 @@
+pygame==2.5.2
+numpy==1.24.3
+pybluez==0.23
+socket3==1.0.3
+dataclasses-json==0.6.4
